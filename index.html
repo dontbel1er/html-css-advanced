@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced HTML & CSS</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">Studio</a>
+      <button class="header__toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+      </button>
+      <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#hero" class="nav__link">Главная</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+          <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему" title="Переключить тему" type="button">
+        <span class="theme-toggle__icon" id="theme-icon">☀</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero reveal-section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__container">
+        <div class="hero__scene" aria-hidden="true">
+          <div class="cube">
+            <div class="cube__face cube__face--front"></div>
+            <div class="cube__face cube__face--back"></div>
+            <div class="cube__face cube__face--right"></div>
+            <div class="cube__face cube__face--left"></div>
+            <div class="cube__face cube__face--top"></div>
+            <div class="cube__face cube__face--bottom"></div>
+          </div>
+        </div>
+
+        <h1 id="hero-title" class="hero__title">Современная веб-разработка</h1>
+        <p class="hero__subtitle">Семантическая верстка, адаптивный дизайн и интерактивность в одном проекте.</p>
+        <button class="btn btn--primary hero__cta" id="open-modal" type="button">Начать проект</button>
+      </div>
+    </section>
+
+    <section class="about reveal-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="about-title" class="section-header__title">О нас</h2>
+          <p class="section-header__desc">Мы создаем доступные и производительные веб-интерфейсы.</p>
+        </header>
+        <div class="about__grid">
+          <article class="about__card">
+            <div class="about__card-inner">
+              <div class="about__card-front">
+                <figure class="about__figure">
+                  <div class="about__icon" aria-hidden="true">&#9851;</div>
+                  <figcaption>
+                    <h3 class="about__card-title">Семантика</h3>
+                    <p class="about__card-text">Правильное использование HTML-тегов улучшает доступность и SEO.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="about__card-back">
+                <h3 class="about__card-title">Подробнее</h3>
+                <p class="about__card-text">Используем header, nav, main, section, article, figure, aside, footer и другие семантические теги.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="about__card">
+            <div class="about__card-inner">
+              <div class="about__card-front">
+                <figure class="about__figure">
+                  <div class="about__icon" aria-hidden="true">&#9881;</div>
+                  <figcaption>
+                    <h3 class="about__card-title">Адаптивность</h3>
+                    <p class="about__card-text">Сайты отлично выглядят на любых устройствах - от телефона до 4K-монитора.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="about__card-back">
+                <h3 class="about__card-title">Подробнее</h3>
+                <p class="about__card-text">Mobile-first подход, гибкие сетки, отзывчивые изображения и типографика для любых экранов.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="about__card">
+            <div class="about__card-inner">
+              <div class="about__card-front">
+                <figure class="about__figure">
+                  <div class="about__icon" aria-hidden="true">&#9854;</div>
+                  <figcaption>
+                    <h3 class="about__card-title">Интерактив</h3>
+                    <p class="about__card-text">Живые элементы повышают вовлеченность и упрощают взаимодействие.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="about__card-back">
+                <h3 class="about__card-title">Подробнее</h3>
+                <p class="about__card-text">CSS-трансформации, 3D-эффекты, плавные анимации и интерактивные состояния.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services reveal-section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="services-title" class="section-header__title">Услуги</h2>
+          <p class="section-header__desc">Раскройте список, чтобы узнать подробности.</p>
+        </header>
+        <div class="accordion" role="region" aria-label="Аккордеон услуг">
+          <details class="accordion__item">
+            <summary class="accordion__header">
+              <span class="accordion__title">Верстка макетов</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion__body">
+              <p>Пиксель-перфект верстка из Figma, Sketch и Adobe XD с использованием семантических тегов и современных стандартов.</p>
+            </div>
+          </details>
+          <details class="accordion__item">
+            <summary class="accordion__header">
+              <span class="accordion__title">Адаптивный дизайн</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion__body">
+              <p>Mobile-first подход, гибкие сетки, отзывчивые изображения и типографика для любых экранов.</p>
+            </div>
+          </details>
+          <details class="accordion__item">
+            <summary class="accordion__header">
+              <span class="accordion__title">SCSS / Препроцессоры</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion__body">
+              <p>Модульная архитектура стилей: переменные, миксины, вложенность и автоматическая компиляция.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact reveal-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="contact-title" class="section-header__title">Контакты</h2>
+          <p class="section-header__desc">Остались вопросы? Напишите нам.</p>
+        </header>
+        <form class="form" action="#" method="post" novalidate>
+          <fieldset class="form__fieldset">
+            <legend class="visually-hidden">Форма обратной связи</legend>
+            <div class="form__group">
+              <label for="name" class="form__label">Имя</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Ваше имя" required>
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email</label>
+              <input type="email" id="email" name="email" class="form__input" placeholder="email@example.com" required>
+            </div>
+            <div class="form__group form__group--wide">
+              <label for="message" class="form__label">Сообщение</label>
+              <textarea id="message" name="message" class="form__input form__input--textarea" rows="5" placeholder="Ваше сообщение..." required></textarea>
+            </div>
+          </fieldset>
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary">Отправить</button>
+            <button type="button" class="btn btn--secondary" id="reset-form">Очистить</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <aside class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__overlay" id="modal-overlay"></div>
+    <div class="modal__content">
+      <header class="modal__header">
+        <h2 id="modal-title" class="modal__title">Начать проект</h2>
+        <button class="modal__close" id="close-modal" aria-label="Закрыть окно" type="button">&times;</button>
+      </header>
+      <div class="modal__body">
+        <p>Оставьте заявку, и мы свяжемся с вами в ближайшее время для обсуждения деталей.</p>
+      </div>
+      <footer class="modal__footer">
+        <a href="#contact" class="btn btn--primary modal__btn" id="modal-go-to-form">Перейти к форме</a>
+      </footer>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__copy">&copy; 2026 Studio. Все права защищены.</p>
+      <nav aria-label="Дополнительная навигация">
+        <ul class="footer__links">
+          <li><a href="#hero">Главная</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
